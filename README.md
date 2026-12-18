@@ -70,3 +70,8 @@ For usage questions, use [SUPPORT.md](SUPPORT.md). Report suspected vulnerabilit
 ## License
 
 Licensed under the [MIT License](LICENSE).
+
+## Related Repositories & Custom Instructions
+
+- See `custom-instruction/` for reusable developer custom instructions aligned with this playbook.
+- Pairs with [Engineering Playbook](https://github.com/ChuanGz/engineering-playbook) and [Production Engineering](https://github.com/ChuanGz/production-engineering).
